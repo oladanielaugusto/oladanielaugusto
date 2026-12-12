@@ -1,16 +1,59 @@
-## Hi there 👋
+<div align="center">
+  <img src="./placa.svg" width="100%" alt="Placa de circuito animada de SEU_NOME ligada a HTML, CSS, JS, PHP, Python, Django, Java, MySQL e Arduino" />
+</div>
 
-<!--
-**oladanielaugusto/oladanielaugusto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+```cpp
+// meu_perfil.ino
+void setup() {
+  Serial.begin(9600);
+  Serial.println("Olá, mundo! Eu sou SEU_NOME.");
+  estudar("IF Sudeste MG");
+}
 
-Here are some ideas to get you started:
+void loop() {
+  aprender();
+  programar();
+  depurar();   // a parte mais demorada
+  cafe();      // opcional, mas recomendado
+}
+```
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔌 Escolha um pino para testar
+
+<details>
+<summary><b>Pino 1: o que aparece na tela</b></summary>
+
+> HTML monta o esqueleto, CSS dá o estilo e JavaScript faz tudo se mexer.
+</details>
+
+<details>
+<summary><b>Pino 2: o que acontece nos bastidores</b></summary>
+
+> PHP, Python com Django e Java cuidam das regras. O MySQL guarda a memória de tudo.
+</details>
+
+<details>
+<summary><b>Pino 3: o que sai da tela</b></summary>
+
+> Com Arduino, o código acende LEDs, lê sensores e mexe no mundo real.
+</details>
+
+<details>
+<summary><b>⚠️ Não aperte este botão</b></summary>
+
+```text
+Traceback (most recent call last):
+  File "curiosidade.py", line 1, in <module>
+CuriosidadeError: você apertou mesmo. Gostei de você!
+```
+</details>
+
+---
+
+### 📡 Monitor serial
+
+```text
+> enviar mensagem para SEU_NOME
+```
+
+[GitHub](https://github.com/SEU_USUARIO) | [LinkedIn](https://www.linkedin.com/in/SEU_LINKEDIN) | [E-mail](mailto:SEU_EMAIL)
