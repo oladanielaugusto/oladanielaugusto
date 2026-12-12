@@ -6,8 +6,7 @@
 // meu_perfil.ino
 void setup() {
   Serial.begin(9600);
-  Serial.println("Olá, mundo! Eu sou SEU_NOME.");
-  estudar("IF Sudeste MG");
+  Serial.println("Olá, mundo! Eu sou Daniel Augusto.");
 }
 
 void loop() {
@@ -18,7 +17,7 @@ void loop() {
 }
 ```
 
-### 🔌 Escolha um pino para testar
+### Escolha um pino para testar
 
 <details>
 <summary><b>Pino 1: o que aparece na tela</b></summary>
@@ -50,10 +49,10 @@ CuriosidadeError: você apertou mesmo. Gostei de você!
 
 ---
 
-### 📡 Monitor serial
+### Monitor serial
 
 ```text
-> enviar mensagem para SEU_NOME
+> Olá, Daniel Augusto! Gostaria de papear contigo. Como vai?
 ```
 
-[GitHub](https://github.com/SEU_USUARIO) | [LinkedIn](https://www.linkedin.com/in/SEU_LINKEDIN) | [E-mail](mailto:SEU_EMAIL)
+[GitHub](https://github.com/oladanielaugusto) | [E-mail](mailto:oladanielaugusto@gmail.com) | [Instagram](https://www.instagram.com/oladanielaugusto/)
